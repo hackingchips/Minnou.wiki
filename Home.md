@@ -1,0 +1,1 @@
+La aplicación Minnou para Android no recolecta, almacena ni envía a terceros ningún tipo de dato, incluidos datos personales.La aplicación no muestra anuncios ni participa en ningún tipo de campaña que pueda recolectar datos o comprometa la privacidad del usuario.
